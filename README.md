@@ -5,7 +5,6 @@
 
 - 📍 所在地：上海
 - 💻 技能：Python, C++, TypeScript, PyTorch, CUDA, Triton
-- 🌐 博客/个人网站：[个人博客](https://lishizheng.blog.csdn.net) [领英](https://www.linkedin.com/in/shizhenglee/)
 
 
 ## 其他兴趣
@@ -16,11 +15,9 @@
 - 看电影：喜欢经典电影, 评分高的电影。
 - 在得到App上听课：得到学分800分以上。
 - 在Coursera上刷课：取得一系列结课证书。
-- 想做但是没时间做的事情：实现一门自己的编程语言；实现一个自己的操作系统。在这之前，需要研究Lisp语言，Linux源码。
 
 
 ## 联系我
-- GitHub: [shizhengLi](https://github.com/shizhengLi)
 - 联系方式：740925018[at]qq[dot]com, shizhengcs[at]gmail[dot]com
 - 欢迎 Star ⭐ 我的项目或提出建议！
   

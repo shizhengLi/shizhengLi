@@ -1,3 +1,30 @@
+
+# Welcome to My GitHub Profile! 👋
+
+## About Me
+Hi, I'm Shizheng Li (李世政). I'm a developer with a passion for large language models, low-level engineering, and open-source software. I enjoy digging into how things work under the hood, building systems from scratch, and exploring the latest advances in AI. I learn by reading open-source code and turning ideas into hands-on projects, with a particular interest in software architecture and design patterns. Beyond coding, I'm an avid English learner and enjoy sharing what I learn through extensive notes on publications like The Economist and TED Talks. Driven by curiosity, I love solving problems, building things, and continuously learning.
+
+- 📍 Location: Shanghai
+- 💻 Skills: Python, C++, TypeScript, PyTorch, CUDA, Triton
+
+
+## Other Interests
+- Mathematics, physics, and logical reasoning: I may not remember every specific concept, but I always strive to keep my reasoning sharp.
+- Reading serious nonfiction: I read 20+ books a year and have read several hundred books to date, primarily covering business, entrepreneurship, biographies, economics, and finance.
+- Visiting exhibitions and museums: I frequently explore exhibitions and museums in Shanghai.
+- Sports: Running, working out, etc. I used to be an avid long-distance runner and participated in marathon events, including the Wuxi Half Marathon, with a half-marathon personal best of 1 hour and 46 minutes.
+- Watching movies: I enjoy classic and highly rated films.
+- Learning on the Dedao App: I've earned over 800 learning credits.
+- Taking courses on Coursera: I've earned a number of course completion certificates.
+
+
+## Contact Me
+- Email: 740925018[at]qq[dot]com, shizhengcs[at]gmail[dot]com
+- Feel free to star ⭐ my projects or share your feedback!
+
+
+Thanks for stopping by! 🚀
+
 # 欢迎访问我的 GitHub 主页！👋
 
 ## 关于我
